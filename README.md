@@ -1,3 +1,4 @@
+> 🚀 Real-time AI CCTV system with intrusion detection using OpenCV and TensorFlow Lite
 # 🚨 AI CCTV Intrusion Detection System
 
 Real-time intrusion detection system using:

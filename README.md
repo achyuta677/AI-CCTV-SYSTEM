@@ -1,32 +1,28 @@
-# AI-CCTV-SYSTEM
-AI-based CCTV Intrusion Detection System using OpenCV and TensorFlow Lite with real-time RTSP streaming, polygon zone detection, and web dashboard.
+# 🚨 AI CCTV Intrusion Detection System
 
-🚨 AI CCTV Intrusion Detection System
+Real-time intrusion detection system using:
+- OpenCV
+- TensorFlow Lite
+- Flask Dashboard
+- RTSP Camera Streaming
 
-A real-time AI-powered surveillance system that detects human intrusion in restricted areas using computer vision and provides live monitoring through a web dashboard.
+## 🔥 Features
+- Live camera streaming
+- Polygon-based intrusion zone
+- Person detection using AI
+- Real-time alerts
+- RTSP input support
+- Web dashboard UI
 
-🔥 Features
-🎥 Live RTSP camera streaming
-🧍 Person detection using TensorFlow Lite
-🔺 Polygon-based intrusion zone drawing
-🚨 Real-time intrusion alerts
-🔄 Dynamic RTSP input (switch cameras live)
-🌐 Web dashboard with live monitoring
-🧹 Zone editing & clearing functionality
-📡 Remote access using Ngrok
+## 🧠 Tech Stack
+Python, OpenCV, TensorFlow Lite, Flask, JavaScript
 
+## 🎯 Use Case
+Smart surveillance system for offices, warehouses, restricted areas.
 
-🧠 Tech Stack
-Python
-OpenCV
-TensorFlow Lite
-Flask (Backend)
-HTML, CSS, JavaScript (Frontend)
+## 🚀 How to Run
+pip install -r requirements.txt
+python app.py
 
-
-📸 How It Works
-Connect to an RTSP camera stream
-Draw a custom polygon zone on the video feed
-System detects humans using AI model
-If a person enters the defined zone → intrusion alert is triggered
-
+Then open:
+http://localhost:5000
